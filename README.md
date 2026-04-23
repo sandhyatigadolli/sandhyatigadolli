@@ -70,9 +70,10 @@ Git • GitHub • VS Code • Postman
 
 ### 📫 Connect With Me
 
-- GitHub: @sandhyatigadolli
-- LinkedIn: add your profile link
-- Email: add your email
+- 🔗 GitHub: https://github.com/sandhyatigadolli  
+- 💼 LinkedIn: https://linkedin.com/in/sandhya-subhas-tigadolli  
+- 📧 Email: tigadollisandhya20@gmail.com  
+
 
 ---
 
